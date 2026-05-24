@@ -1,0 +1,27 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+venv/
+ENV/
+env/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project specific: Ignore large data files and trained models
+data/raw/
+data/processed/
+models/saved/
+
+# Keep the directories but ignore their contents (optional, but clean)
+# If you want to keep data/ and models/ directories in git:
+# !data/.gitkeep
+# !models/saved/.gitkeep
